@@ -1,0 +1,311 @@
+/* WhatWeDo.css */
+:root {
+  --black: #000000;
+  --white: #ffffff;
+  --white-soft: #f0f0f0;
+  --black-soft: #1a1a1a;
+  --border: #333333;
+  --accent: #8b5cf6;
+  --accent-light: #a78bfa;
+  --accent-dark: #7c3aed;
+  
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+  
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.5rem;
+  --text-4xl: 3.5rem;
+}
+
+.what-we-do {
+  background-color: var(--black);
+  color: var(--white);
+  padding: var(--space-2xl) var(--space-md);
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid var(--border);
+}
+
+.what-we-do::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(
+    circle at 70% 30%,
+    rgba(139, 92, 246, 0.1) 0%,
+    transparent 70%
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+
+.what-we-do__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Eyebrow Styles */
+.eyebrow {
+  margin-bottom: var(--space-md);
+}
+
+.eyebrow-text {
+  display: inline-block;
+  font-family: 'Neue Haas Grotesk Text', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding: 0.5rem 1rem;
+  
+  
+  position: relative;
+}
+
+.eyebrow-text::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 2px;
+  background: var(--accent);
+  opacity: 0.6;
+}
+
+.what-we-do__headline {
+  font-size: var(--text-4xl);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-md);
+  color: var(--white);
+  position: relative;
+}
+
+.what-we-do__headline .highlight {
+  color: var(--accent);
+  position: relative;
+  display: inline-block;
+}
+
+.what-we-do__headline .highlight::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.what-we-do__headline:hover .highlight::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.what-we-do__subheadline {
+  font-family: 'Neue Haas Grotesk Text', sans-serif;
+  font-size: var(--text-lg);
+  line-height: 1.8;
+  color: var(--white-soft);
+  max-width: 56ch;
+  margin: 0 auto var(--space-xl);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+  list-style: none;
+  padding: 0;
+}
+
+.service-item {
+  position: relative;
+  padding: var(--space-xl);
+  border: 1px solid var(--border);
+  background-color: var(--black-soft);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.service-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.service-item:hover {
+  border-color: var(--accent);
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.2);
+}
+
+.service-item:hover::before {
+  opacity: 1;
+}
+
+.service-icon {
+  width: 56px;
+  height: 56px;
+  background: rgba(139, 92, 246, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-sm);
+  color: var(--accent);
+  transition: all 0.4s ease;
+}
+
+.service-item:hover .service-icon {
+  background: var(--accent);
+  color: var(--white);
+  transform: rotate(10deg) scale(1.1);
+}
+
+.service-item h3 {
+  font-family: 'Neue Haas Grotesk Text', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.4;
+  transition: color 0.3s ease;
+}
+
+.service-item:hover h3 {
+  color: var(--accent-light);
+}
+
+/* Redesigned Button */
+.explore-button {
+  background: var(--accent);
+  color: var(--white);
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 50px;
+  font-family: 'Neue Haas Grotesk Text', sans-serif;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 16px rgba(139, 92, 246, 0.3);
+}
+
+.explore-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--accent-dark);
+  transform: translateX(-100%);
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+  z-index: 0;
+}
+
+.explore-button:hover::before {
+  transform: translateX(0);
+}
+
+.explore-link {
+  color: inherit;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.arrow {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.explore-button:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* Show More Button */
+.show-more-button {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 0.75rem 1.5rem;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 0.875rem;
+  border-radius: 50px;
+  margin: 2rem auto;
+  cursor: pointer;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.show-more-button:hover {
+  background: rgba(139, 92, 246, 0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .what-we-do__headline {
+    font-size: var(--text-3xl);
+  }
+  
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .service-item {
+    padding: var(--space-lg);
+  }
+}
+
+@media (max-width: 480px) {
+  .what-we-do__headline {
+    font-size: var(--text-2xl);
+  }
+  
+  .explore-button {
+    padding: 0.875rem 1.5rem;
+    font-size: 0.875rem;
+  }
+  
+  .service-icon {
+    width: 48px;
+    height: 48px;
+  }
+}

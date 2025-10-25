@@ -1,0 +1,54 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Neue+Haas+Grotesk+Text:wght@400;500&display=swap');
+
+:root {
+  /* COLOR VARIABLES ONLY */
+  --black: #000000;
+  --white: #ffffff;
+  --white-soft: #f0f0f0;
+  --black-soft: #1a1a1a;
+  --border: #333333;
+  --border-light: #e0e0e0;
+  --accent: #8b5cf6;
+  --accent-light: #a78bfa;
+}
+
+/* BASE RESET ONLY - NO COMPONENT STYLES */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--black);
+  color: var(--white);
+  font-family: 'Neue Haas Grotesk Text', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* REMOVED ALL THESE TO PREVENT COMPONENT STYLES:
+   - Typography styles (h1-h6, a)
+   - App container styles
+   - Utility classes
+   - Button styles
+   - Animation keyframes
+*/
+/* Ensure proper scroll behavior */
+.app,
+.main-content,
+.route-container {
+  position: relative;
+}
+
+/* Optional: Smooth scrolling for better UX */
+html {
+  scroll-behavior: smooth;
+}

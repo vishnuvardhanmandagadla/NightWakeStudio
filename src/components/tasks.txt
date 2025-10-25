@@ -1,0 +1,18 @@
+counting boxes doen
+about hide done
+logo design done
+footer done
+heading font style change done
+buttons setup 2 buttons balance,done
+component names side done
+cookies balance-- no
+contact ui done
+page redirection on top done
+nav bar-blog done
+contact databse link done
+admin panel done
+blog seperate page done
+counters admin access--
+services page button arrow done
+
+.firebase dist node_modules public public/index.html public/vite.svg src src/assets src/components src/components/Admin src/components/Admin/AdminDashboard.css src/components/Admin/AdminDashboard.jsx src/components/Admin/AdminLogin.css src/components/Admin/AdminLogin.jsx src/components/Legal src/components/About.css src/components/About.jsx src/components/Blog.css src/components/Blog.jsx src/components/btn.html src/components/CaseStudies.css src/components/CaseStudies.jsx src/components/Contact.css src/components/Contact.jsx src/components/CookieBanner.jsx src/components/CTASection.css src/components/CTASection.jsx src/components/Footer.css src/components/Footer.jsx src/components/Hero.css src/components/Hero.jsx src/components/Navbar.css src/components/Navbar.jsx src/components/ProjectedResults.css src/components/ProjectedResults.jsx src/components/Services.css src/components/Services.jsx src/components/tasks.txt src/components/WhatWeDo.css src/components/WhatWeDo.jsx src/components/WhyNightwake.css src/components/WhyNightwake.jsx src/config src/config/firebaseConfig.js src/hooks src/hooks/useCookieConsent.js src/App.css src/App.jsx src/index.css src/main.jsx .firebaserc .gitignore eslint.config.js firebase.json index.html package-lock.json package.json pglite-debug.log README.md vite.config.js

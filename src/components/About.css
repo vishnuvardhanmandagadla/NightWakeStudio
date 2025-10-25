@@ -1,0 +1,223 @@
+/* About.css */
+:root {
+  --black: #0a0a0a;
+  --white: #ffffff;
+  --white-soft: #e5e5e5;
+  --accent: #8b5cf6;
+  --accent-light: #a78bfa;
+  --accent-dark: #6d28d9;
+  --border: #2a2a2a;
+}
+
+/* Base Styles */
+.about-page {
+  background-color: var(--black);
+  color: var(--white);
+}
+
+/* Hero Section */
+.about-hero {
+  position: relative;
+  padding: 8rem 2rem;
+  text-align: center;
+  overflow: hidden;
+  background: radial-gradient(circle at 70% 30%, rgba(139, 92, 246, 0.1) 0%, transparent 70%);
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: var(--white-soft);
+}
+
+.highlight {
+  background: linear-gradient(90deg, var(--accent), var(--accent-light));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Content Container */
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2rem 6rem;
+}
+
+/* Section Styles */
+.about-section {
+  margin-bottom: 4rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-light));
+}
+
+.section-content {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--white-soft);
+}
+
+.emphasis {
+  font-style: italic;
+  color: var(--accent-light);
+  margin-top: 1.5rem;
+  position: relative;
+  padding-left: 2rem;
+}
+
+.emphasis::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  height: 2px;
+  width: 1.5rem;
+  background: var(--accent);
+}
+
+/* Approach List */
+.approach-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.approach-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.125rem;
+  cursor: default;
+  color: var(--white-soft);
+}
+
+.arrow {
+  color: var(--accent);
+  font-weight: 700;
+  transition: transform 0.3s ease;
+}
+
+.approach-item:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* Clients Section */
+.clients-description {
+  font-size: 1.125rem;
+  color: var(--white-soft);
+}
+
+/* CTA Section */
+.about-cta {
+  text-align: center;
+  margin-top: 6rem;
+}
+
+.cta-text {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-bottom: 2rem;
+  color: var(--accent-light);
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  color: var(--white);
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  box-shadow: 0 4px 20px rgba(139, 92, 246, 0.3);
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(139, 92, 246, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 6rem 1.5rem;
+  }
+  
+  .about-container {
+    padding: 0 1.5rem 4rem;
+  }
+  
+  .section-title {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    padding: 4rem 1rem;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+}
+
+/* Add these to About.css */
+.clients-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 1.5rem 0;
+}
+
+.clients-list li {
+  margin-bottom: 0.8rem;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.clients-list li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--primary-color);
+}
+
+.mission-section {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
